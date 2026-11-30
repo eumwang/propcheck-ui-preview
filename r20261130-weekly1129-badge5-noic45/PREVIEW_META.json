@@ -1,0 +1,34 @@
+{
+  "name": "r20261130-weekly1129-badge5-noic45",
+  "base_deploy": "6b0ae3d2a74d76e63b52ad2e",
+  "parent_preview": "r20261130-weekly1129-badge5",
+  "parent_commit": "7b19a54c14f1ac11613ed2f031490102b5f4421e",
+  "parent_tsv_sha256": "b0fe9da01a64595a7dfc49a05ff4b3818d5aa01b1e9afb73c41d75c9bab34bf8",
+  "tsv_sha256": "794070b8af960ecfd98c96c7627014905dd3a0267114b7b0f933e78a5e659673",
+  "tsv_files": 236,
+  "overlay_changed": 173,
+  "overlay_new": 63,
+  "overlay_same": 1394,
+  "vs_b0fe9da0": {
+    "removed": [
+      "assets/approved-provider-offers-20261129-ja.js",
+      "assets/approved-provider-offers-enko-r20261129.js"
+    ],
+    "added": [
+      "assets/approved-provider-offers-20261130-ja.js",
+      "assets/approved-provider-offers-enko-r20261130.js"
+    ],
+    "sha_changed": [
+      "companies/icfunded-fx-cfd/index.html",
+      "en/companies/icfunded-fx-cfd/index.html",
+      "ko/companies/icfunded-fx-cfd/index.html"
+    ]
+  },
+  "tangem_overlap": [],
+  "publish_plus_tangem_tsv_sha256": "a0cab30df684f0076ab48997a434450d003d31b3f621822ae2d5e76a97d5e855",
+  "publish_plus_tangem_files": 239,
+  "new_ja_sha256": "cbfe9a910c55312caabb687920361eae19b4b19f920b9b804929c722a41c7068",
+  "new_enko_sha256": "08e140f7e5f581abce4841f13f47c716f5d4501b4b9e87113731b491bc9ccd85",
+  "coupon_js_sha256": "ccd68a7be4072e886c592326d75929ac0403703b89f98858cb4127618e490e57",
+  "note": "Confirmation only. Not for production. BLACKIC45 display removed. TREAT40 not restored."
+}
