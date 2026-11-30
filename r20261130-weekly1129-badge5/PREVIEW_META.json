@@ -1,0 +1,446 @@
+{
+  "name": "r20261130-weekly1129-badge5",
+  "base_deploy": "6b0ae3d2a74d76e63b52ad2e",
+  "weekly_preview": "r20261130-weekly1129b",
+  "weekly_commit": "cdb71f47a6c2931df62aaa1bdbedd4fc4d7f6975",
+  "weekly_tsv_sha256": "ea8859008a0a2514099b37f0f7b295a3ce58d2c1d8e0348567d863c64de66a0b",
+  "badge5_commit": "6d9ee09e4042c0ff8894ea3e53c1858827c8d322",
+  "badge5_tsv_sha256": "d938997126ee5ae9489586291f786c2e611329bb816615d04e831d4fdba3a4cc",
+  "tsv_sha256": "b0fe9da01a64595a7dfc49a05ff4b3818d5aa01b1e9afb73c41d75c9bab34bf8",
+  "tsv_files": 236,
+  "overlay_changed": 173,
+  "overlay_new": 63,
+  "overlay_same": 1394,
+  "preview_files": 1630,
+  "html": 221,
+  "note": "Confirmation preview only. Not for production. Badge5 pub files were not modified. 24 overlapping HTML files were merged; 6 used manual asset-tag union.",
+  "overlap": [
+    {
+      "path": "companies/fundedhive-onchain/index.html",
+      "method": "diff3",
+      "sha256": "a0fdd6fbeaee50086f7e216d2599d48bce89388b1a29e44592e20528c0e59fc9",
+      "added_badge_refs": [
+        "/assets/provider-offer-pr-marker-20261129.css",
+        "/assets/provider-offer-pr-marker-20261130b.js",
+        "/perf-data/8595adbd93cf3394b3543541.js",
+        "/preview-v217-r6-w1122v77c.js"
+      ],
+      "kept_weekly_refs": [
+        "/perf-data/10aa3f33d88ac8b8d3a36c2d.js",
+        "/preview-v217-r6-w1129v78.js"
+      ]
+    },
+    {
+      "path": "companies/fundora-fx-cfd/index.html",
+      "method": "diff3",
+      "sha256": "e3b1146aae78259ad9445d3b79efee16911f99429dd4f4fdac0154e690358a22",
+      "added_badge_refs": [
+        "/assets/provider-offer-pr-marker-20261129.css",
+        "/assets/provider-offer-pr-marker-20261130b.js",
+        "/perf-data/8595adbd93cf3394b3543541.js",
+        "/preview-v217-r6-w1122v77c.js"
+      ],
+      "kept_weekly_refs": [
+        "/perf-data/10aa3f33d88ac8b8d3a36c2d.js",
+        "/preview-v217-r6-w1129v78.js"
+      ]
+    },
+    {
+      "path": "companies/hypernova-onchain/index.html",
+      "method": "diff3",
+      "sha256": "fcc01318cccea0a87680f68bd6204d45e52e6ca0e7a41c4d0b0d5b6cc4207629",
+      "added_badge_refs": [
+        "/assets/provider-offer-pr-marker-20261129.css",
+        "/assets/provider-offer-pr-marker-20261130b.js",
+        "/perf-data/8595adbd93cf3394b3543541.js",
+        "/preview-v217-r6-w1122v77c.js"
+      ],
+      "kept_weekly_refs": [
+        "/perf-data/10aa3f33d88ac8b8d3a36c2d.js",
+        "/preview-v217-r6-w1129v78.js"
+      ]
+    },
+    {
+      "path": "companies/icfunded-fx-cfd/index.html",
+      "method": "manual-asset-union",
+      "sha256": "6a35f7a0e80c9f149ffb704aac1a350048b093cb9953ab5aa8502ee1bc9b725c",
+      "added_badge_refs": [
+        "/assets/approved-provider-offers-20261129-ja.js?v=1",
+        "/assets/provider-offer-pr-marker-20261129.css",
+        "/assets/provider-offer-pr-marker-20261130b.js",
+        "/perf-data/8595adbd93cf3394b3543541.js",
+        "/preview-v217-r6-w1122v77c.js"
+      ],
+      "kept_weekly_refs": [
+        "/perf-data/10aa3f33d88ac8b8d3a36c2d.js",
+        "/preview-v217-r6-w1129v78.js"
+      ]
+    },
+    {
+      "path": "companies/monetafunded-fx-cfd/index.html",
+      "method": "diff3",
+      "sha256": "234c642e8006b7e940bf2c557c24d720224f8795209b583443c5710aba486f99",
+      "added_badge_refs": [
+        "/assets/provider-offer-pr-marker-20261129.css",
+        "/assets/provider-offer-pr-marker-20261130b.js",
+        "/perf-data/8595adbd93cf3394b3543541.js",
+        "/preview-v217-r6-w1122v77c.js"
+      ],
+      "kept_weekly_refs": [
+        "/perf-data/10aa3f33d88ac8b8d3a36c2d.js",
+        "/preview-v217-r6-w1129v78.js"
+      ]
+    },
+    {
+      "path": "companies/propr-onchain/index.html",
+      "method": "diff3",
+      "sha256": "b06d8ba88dee500e1cc4edc342f9d7e209b346e149951d412b4e352ceb47439e",
+      "added_badge_refs": [
+        "/assets/provider-offer-pr-marker-20261129.css",
+        "/assets/provider-offer-pr-marker-20261130b.js",
+        "/perf-data/8595adbd93cf3394b3543541.js",
+        "/preview-v217-r6-w1122v77c.js"
+      ],
+      "kept_weekly_refs": [
+        "/perf-data/10aa3f33d88ac8b8d3a36c2d.js",
+        "/preview-v217-r6-w1129v78.js"
+      ]
+    },
+    {
+      "path": "companies/rzr-funded/index.html",
+      "method": "diff3",
+      "sha256": "4ee58324fd3ff055542e1e09859a4e00943cdd49bb4987eaf8308739c141c38e",
+      "added_badge_refs": [
+        "/assets/provider-offer-pr-marker-20261129.css",
+        "/assets/provider-offer-pr-marker-20261130b.js",
+        "/perf-data/8595adbd93cf3394b3543541.js",
+        "/preview-v217-r6-w1122v77c.js"
+      ],
+      "kept_weekly_refs": [
+        "/perf-data/10aa3f33d88ac8b8d3a36c2d.js",
+        "/preview-v217-r6-w1129v78.js"
+      ]
+    },
+    {
+      "path": "en/companies/fundedhive-onchain/index.html",
+      "method": "diff3",
+      "sha256": "c6088269061e5507960a7966534fe759c2c523f0c0a2435f481a1f476b556ffa",
+      "added_badge_refs": [
+        "/assets/provider-offer-pr-marker-20261129.css",
+        "/assets/provider-offer-pr-marker-20261130b.js",
+        "/assets/weekly-scope-enko-h20261123v77.js",
+        "/perf-data/f17ff00f33ad5571ee2ebfd9.js",
+        "/preview-v217-r6-enko-w1122v77c.js"
+      ],
+      "kept_weekly_refs": [
+        "/assets/weekly-scope-enko-h20261130v78.js",
+        "/perf-data/d1381f643114abe2587ec7d0.js",
+        "/preview-v217-r6-enko-w1129v78.js"
+      ]
+    },
+    {
+      "path": "en/companies/fundora-fx-cfd/index.html",
+      "method": "diff3",
+      "sha256": "5973c1529b9eeb8a90b2e29207512bce3876948dfe5706b1f7fee95a77f5112c",
+      "added_badge_refs": [
+        "/assets/provider-offer-pr-marker-20261129.css",
+        "/assets/provider-offer-pr-marker-20261130b.js",
+        "/assets/weekly-scope-enko-h20261123v77.js",
+        "/perf-data/f17ff00f33ad5571ee2ebfd9.js",
+        "/preview-v217-r6-enko-w1122v77c.js"
+      ],
+      "kept_weekly_refs": [
+        "/assets/weekly-scope-enko-h20261130v78.js",
+        "/perf-data/d1381f643114abe2587ec7d0.js",
+        "/preview-v217-r6-enko-w1129v78.js"
+      ]
+    },
+    {
+      "path": "en/companies/hypernova-onchain/index.html",
+      "method": "diff3",
+      "sha256": "9b038297268fd6e5531879713ed558e6baf6c12b59d4779be69bfe179dadc9cc",
+      "added_badge_refs": [
+        "/assets/provider-offer-pr-marker-20261129.css",
+        "/assets/provider-offer-pr-marker-20261130b.js",
+        "/assets/weekly-scope-enko-h20261123v77.js",
+        "/perf-data/f17ff00f33ad5571ee2ebfd9.js",
+        "/preview-v217-r6-enko-w1122v77c.js"
+      ],
+      "kept_weekly_refs": [
+        "/assets/weekly-scope-enko-h20261130v78.js",
+        "/perf-data/d1381f643114abe2587ec7d0.js",
+        "/preview-v217-r6-enko-w1129v78.js"
+      ]
+    },
+    {
+      "path": "en/companies/icfunded-fx-cfd/index.html",
+      "method": "manual-asset-union",
+      "sha256": "3d146a0e805a56f9652275b45f11445a6836133ca728534553877a5787bd1c9d",
+      "added_badge_refs": [
+        "/assets/approved-provider-offers-enko-r20261129.js",
+        "/assets/provider-offer-pr-marker-20261129.css",
+        "/assets/provider-offer-pr-marker-20261130b.js",
+        "/assets/weekly-scope-enko-h20261123v77.js",
+        "/perf-data/f17ff00f33ad5571ee2ebfd9.js",
+        "/preview-v217-r6-enko-w1122v77c.js"
+      ],
+      "kept_weekly_refs": [
+        "/assets/weekly-scope-enko-h20261130v78.js",
+        "/perf-data/d1381f643114abe2587ec7d0.js",
+        "/preview-v217-r6-enko-w1129v78.js"
+      ]
+    },
+    {
+      "path": "en/companies/monetafunded-fx-cfd/index.html",
+      "method": "diff3",
+      "sha256": "18b1db0de443636a29067b688e3547764e544d4db4bd99124578360718e34767",
+      "added_badge_refs": [
+        "/assets/provider-offer-pr-marker-20261129.css",
+        "/assets/provider-offer-pr-marker-20261130b.js",
+        "/assets/weekly-scope-enko-h20261123v77.js",
+        "/perf-data/f17ff00f33ad5571ee2ebfd9.js",
+        "/preview-v217-r6-enko-w1122v77c.js"
+      ],
+      "kept_weekly_refs": [
+        "/assets/weekly-scope-enko-h20261130v78.js",
+        "/perf-data/d1381f643114abe2587ec7d0.js",
+        "/preview-v217-r6-enko-w1129v78.js"
+      ]
+    },
+    {
+      "path": "en/companies/propr-onchain/index.html",
+      "method": "diff3",
+      "sha256": "db9528f71077810b5223f4f6bd666d1b50130d7032e3224ea0280ef46ab9d1ee",
+      "added_badge_refs": [
+        "/assets/provider-offer-pr-marker-20261129.css",
+        "/assets/provider-offer-pr-marker-20261130b.js",
+        "/assets/weekly-scope-enko-h20261123v77.js",
+        "/perf-data/f17ff00f33ad5571ee2ebfd9.js",
+        "/preview-v217-r6-enko-w1122v77c.js"
+      ],
+      "kept_weekly_refs": [
+        "/assets/weekly-scope-enko-h20261130v78.js",
+        "/perf-data/d1381f643114abe2587ec7d0.js",
+        "/preview-v217-r6-enko-w1129v78.js"
+      ]
+    },
+    {
+      "path": "en/companies/rzr-funded/index.html",
+      "method": "diff3",
+      "sha256": "1179210097db673c4e48406df1fb307f93665830df0b50c33d583381f2cba13a",
+      "added_badge_refs": [
+        "/assets/provider-offer-pr-marker-20261129.css",
+        "/assets/provider-offer-pr-marker-20261130b.js",
+        "/assets/weekly-scope-enko-h20261123v77.js",
+        "/perf-data/f17ff00f33ad5571ee2ebfd9.js",
+        "/preview-v217-r6-enko-w1122v77c.js"
+      ],
+      "kept_weekly_refs": [
+        "/assets/weekly-scope-enko-h20261130v78.js",
+        "/perf-data/d1381f643114abe2587ec7d0.js",
+        "/preview-v217-r6-enko-w1129v78.js"
+      ]
+    },
+    {
+      "path": "en/index.html",
+      "method": "manual-asset-union",
+      "sha256": "bb12bbb2983934cae55bbcc5c7f31301dbe7450db844b39178fa53a7b9dfb6c6",
+      "added_badge_refs": [
+        "/assets/comparison-fold-dedupe-20261130.js",
+        "/assets/comparison-official-new3-20261130.js",
+        "/assets/comparison-pr-marker-20261130.css",
+        "/assets/comparison-pr-marker-20261130.js",
+        "/assets/featured-pr-marker-20261129.css",
+        "/assets/featured-pr-marker-20261129.js",
+        "/assets/rank-delta-h20261123v77.js",
+        "/assets/weekly-scope-enko-h20261123v77.js",
+        "/comparison-reviewed-period-v234-enko-w1122v77c.js",
+        "/comparison-ux-v183-en-h20261123v77c.js",
+        "/perf-data/f17ff00f33ad5571ee2ebfd9.js",
+        "/preview-v217-r6-enko-w1122v77c.js"
+      ],
+      "kept_weekly_refs": [
+        "/assets/rank-delta-h20261130v78.js",
+        "/assets/weekly-scope-enko-h20261130v78.js",
+        "/comparison-reviewed-period-v234-enko-w1129v78.js",
+        "/comparison-ux-v183-en-h20261130v78.js",
+        "/perf-data/d1381f643114abe2587ec7d0.js",
+        "/preview-v217-r6-enko-w1129v78.js"
+      ]
+    },
+    {
+      "path": "index.html",
+      "method": "manual-asset-union",
+      "sha256": "7480abf8c119c7d2d9469e7084695aea1ac7276f6e43752214247247b7d86a77",
+      "added_badge_refs": [
+        "/assets/comparison-fold-dedupe-20261130.js",
+        "/assets/comparison-official-new3-20261130.js",
+        "/assets/comparison-pr-marker-20261130.css",
+        "/assets/comparison-pr-marker-20261130.js",
+        "/assets/featured-pr-marker-20261129.css",
+        "/assets/featured-pr-marker-20261129.js",
+        "/assets/rank-delta-h20261123v77.js",
+        "/assets/weekly-scope-ja-h20261123v77.js",
+        "/comparison-reviewed-period-v234-ja-w1122v77c.js",
+        "/comparison-ux-v183-ja-h20261123v77c.js",
+        "/perf-data/8595adbd93cf3394b3543541.js",
+        "/preview-v217-r6-w1122v77c.js"
+      ],
+      "kept_weekly_refs": [
+        "/assets/rank-delta-h20261130v78.js",
+        "/assets/weekly-scope-ja-h20261130v78.js",
+        "/comparison-reviewed-period-v234-ja-w1129v78.js",
+        "/comparison-ux-v183-ja-h20261130v78.js",
+        "/perf-data/10aa3f33d88ac8b8d3a36c2d.js",
+        "/preview-v217-r6-w1129v78.js"
+      ]
+    },
+    {
+      "path": "ko/companies/fundedhive-onchain/index.html",
+      "method": "diff3",
+      "sha256": "8c849be27e4c959f6e7b6ae08565aee47531863eda0f6125acbd418fe419ac74",
+      "added_badge_refs": [
+        "/assets/provider-offer-pr-marker-20261129.css",
+        "/assets/provider-offer-pr-marker-20261130b.js",
+        "/assets/weekly-scope-enko-h20261123v77.js",
+        "/perf-data/f17ff00f33ad5571ee2ebfd9.js",
+        "/preview-v217-r6-enko-w1122v77c.js"
+      ],
+      "kept_weekly_refs": [
+        "/assets/weekly-scope-enko-h20261130v78.js",
+        "/perf-data/d1381f643114abe2587ec7d0.js",
+        "/preview-v217-r6-enko-w1129v78.js"
+      ]
+    },
+    {
+      "path": "ko/companies/fundora-fx-cfd/index.html",
+      "method": "diff3",
+      "sha256": "99ad3ec9ee988141096f8207e34670fd1aa7955398d0cee010b7d48f4915d48b",
+      "added_badge_refs": [
+        "/assets/provider-offer-pr-marker-20261129.css",
+        "/assets/provider-offer-pr-marker-20261130b.js",
+        "/assets/weekly-scope-enko-h20261123v77.js",
+        "/perf-data/f17ff00f33ad5571ee2ebfd9.js",
+        "/preview-v217-r6-enko-w1122v77c.js"
+      ],
+      "kept_weekly_refs": [
+        "/assets/weekly-scope-enko-h20261130v78.js",
+        "/perf-data/d1381f643114abe2587ec7d0.js",
+        "/preview-v217-r6-enko-w1129v78.js"
+      ]
+    },
+    {
+      "path": "ko/companies/hypernova-onchain/index.html",
+      "method": "diff3",
+      "sha256": "2425dab86134a93a50c1654913d39201c0c6145887e9bcacf0fede2d82448921",
+      "added_badge_refs": [
+        "/assets/provider-offer-pr-marker-20261129.css",
+        "/assets/provider-offer-pr-marker-20261130b.js",
+        "/assets/weekly-scope-enko-h20261123v77.js",
+        "/perf-data/f17ff00f33ad5571ee2ebfd9.js",
+        "/preview-v217-r6-enko-w1122v77c.js"
+      ],
+      "kept_weekly_refs": [
+        "/assets/weekly-scope-enko-h20261130v78.js",
+        "/perf-data/d1381f643114abe2587ec7d0.js",
+        "/preview-v217-r6-enko-w1129v78.js"
+      ]
+    },
+    {
+      "path": "ko/companies/icfunded-fx-cfd/index.html",
+      "method": "manual-asset-union",
+      "sha256": "8a94c0dc7c4bb245be22348315bb7ff47563a943998ad9cb0cb88bf713ff73cf",
+      "added_badge_refs": [
+        "/assets/approved-provider-offers-enko-r20261129.js",
+        "/assets/provider-offer-pr-marker-20261129.css",
+        "/assets/provider-offer-pr-marker-20261130b.js",
+        "/assets/weekly-scope-enko-h20261123v77.js",
+        "/perf-data/f17ff00f33ad5571ee2ebfd9.js",
+        "/preview-v217-r6-enko-w1122v77c.js"
+      ],
+      "kept_weekly_refs": [
+        "/assets/weekly-scope-enko-h20261130v78.js",
+        "/perf-data/d1381f643114abe2587ec7d0.js",
+        "/preview-v217-r6-enko-w1129v78.js"
+      ]
+    },
+    {
+      "path": "ko/companies/monetafunded-fx-cfd/index.html",
+      "method": "diff3",
+      "sha256": "8d5c099d5d2934e8a19d76c732888f06279e826741df1e8ea79c33ec6fdd704b",
+      "added_badge_refs": [
+        "/assets/provider-offer-pr-marker-20261129.css",
+        "/assets/provider-offer-pr-marker-20261130b.js",
+        "/assets/weekly-scope-enko-h20261123v77.js",
+        "/perf-data/f17ff00f33ad5571ee2ebfd9.js",
+        "/preview-v217-r6-enko-w1122v77c.js"
+      ],
+      "kept_weekly_refs": [
+        "/assets/weekly-scope-enko-h20261130v78.js",
+        "/perf-data/d1381f643114abe2587ec7d0.js",
+        "/preview-v217-r6-enko-w1129v78.js"
+      ]
+    },
+    {
+      "path": "ko/companies/propr-onchain/index.html",
+      "method": "diff3",
+      "sha256": "83b811e522573982259eeb03a1cd9d321731e8fc99d2ce33cc035cbcd0427865",
+      "added_badge_refs": [
+        "/assets/provider-offer-pr-marker-20261129.css",
+        "/assets/provider-offer-pr-marker-20261130b.js",
+        "/assets/weekly-scope-enko-h20261123v77.js",
+        "/perf-data/f17ff00f33ad5571ee2ebfd9.js",
+        "/preview-v217-r6-enko-w1122v77c.js"
+      ],
+      "kept_weekly_refs": [
+        "/assets/weekly-scope-enko-h20261130v78.js",
+        "/perf-data/d1381f643114abe2587ec7d0.js",
+        "/preview-v217-r6-enko-w1129v78.js"
+      ]
+    },
+    {
+      "path": "ko/companies/rzr-funded/index.html",
+      "method": "diff3",
+      "sha256": "87c0178f297165802f37caa1286ad959270293456215e4c6d5c1b01d425e0aa6",
+      "added_badge_refs": [
+        "/assets/provider-offer-pr-marker-20261129.css",
+        "/assets/provider-offer-pr-marker-20261130b.js",
+        "/assets/weekly-scope-enko-h20261123v77.js",
+        "/perf-data/f17ff00f33ad5571ee2ebfd9.js",
+        "/preview-v217-r6-enko-w1122v77c.js"
+      ],
+      "kept_weekly_refs": [
+        "/assets/weekly-scope-enko-h20261130v78.js",
+        "/perf-data/d1381f643114abe2587ec7d0.js",
+        "/preview-v217-r6-enko-w1129v78.js"
+      ]
+    },
+    {
+      "path": "ko/index.html",
+      "method": "manual-asset-union",
+      "sha256": "11a1ec5f3baf74bb38fe2bc81e1510ebe2cc3268978289104c81e2dbfc7c7f56",
+      "added_badge_refs": [
+        "/assets/comparison-fold-dedupe-20261130.js",
+        "/assets/comparison-official-new3-20261130.js",
+        "/assets/comparison-pr-marker-20261130.css",
+        "/assets/comparison-pr-marker-20261130.js",
+        "/assets/featured-pr-marker-20261129.css",
+        "/assets/featured-pr-marker-20261129.js",
+        "/assets/rank-delta-h20261123v77.js",
+        "/assets/weekly-scope-enko-h20261123v77.js",
+        "/comparison-reviewed-period-v234-enko-w1122v77c.js",
+        "/comparison-ux-v183-ko-h20261123v77c.js",
+        "/perf-data/f17ff00f33ad5571ee2ebfd9.js",
+        "/preview-v217-r6-enko-w1122v77c.js"
+      ],
+      "kept_weekly_refs": [
+        "/assets/rank-delta-h20261130v78.js",
+        "/assets/weekly-scope-enko-h20261130v78.js",
+        "/comparison-reviewed-period-v234-enko-w1129v78.js",
+        "/comparison-ux-v183-ko-h20261130v78.js",
+        "/perf-data/d1381f643114abe2587ec7d0.js",
+        "/preview-v217-r6-enko-w1129v78.js"
+      ]
+    }
+  ]
+}
