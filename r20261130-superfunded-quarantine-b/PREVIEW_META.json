@@ -1,0 +1,10 @@
+{
+  "name": "r20261130-superfunded-quarantine-b",
+  "base_deploy": "6b0d3e0164d1415d5ded717c",
+  "tsv_sha256": "23e656253caa4289e25f1650133e2a9a2c76d9d7b85259ade94c456494e2c386",
+  "tsv_files": 223,
+  "preview_mode": "slim-changed-files-plus-prod-assets",
+  "note": "Changed files only. Unchanged CSS/JS/images point at https://propchecklab.com/. After approved deletion of 8 old preview folders, Pages may be under 1GB.",
+  "prev_tsv_sha256": "2635aa8edcaa2fbcb9960750fa71221c99e412f07a19ea6ad102ce559f97f0f1",
+  "prev_preview": "r20261130-superfunded-quarantine"
+}
