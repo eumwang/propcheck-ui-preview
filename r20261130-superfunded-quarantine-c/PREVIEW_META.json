@@ -1,0 +1,10 @@
+{
+  "name": "r20261130-superfunded-quarantine-c",
+  "base_deploy": "6b0d3e0164d1415d5ded717c",
+  "tsv_sha256": "e3f7fa55a006b0f0c3d010c0887329dbeb852c8ad6d21c7a116d9b371ced5894",
+  "tsv_files": 225,
+  "preview_mode": "slim-changed-files-plus-prod-assets",
+  "note": "Changed files only. Unchanged assets point at https://propchecklab.com/. Preview guard maps missing root-relative fetches to production. Old perf-data loaders restored; new loaders 7200cf3115e0f6208b683905.js and 4d2d3b80cfc9e6a867da8be4.js.",
+  "prev_tsv_sha256": "23e656253caa4289e25f1650133e2a9a2c76d9d7b85259ade94c456494e2c386",
+  "prev_preview": "r20261130-superfunded-quarantine-b"
+}
