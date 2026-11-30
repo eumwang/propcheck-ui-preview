@@ -1,0 +1,3 @@
+/* FundedHive 紹介記事：PR マークをボタンの上から「クーポンコード」枠のすぐ上へ移したときのすき間だけ（PR の大きさ・形は guide-pr-marker-20261129.css のまま）。【K】PROPCHECK 2026-11-30 YAMAAN依頼 */
+.af-buttons+.af-pr-marker,.af-register+.af-pr-marker{margin-top:12px}
+.af-pr-marker+.guide-coupon{margin-top:0}
