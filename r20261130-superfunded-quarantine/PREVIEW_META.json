@@ -1,0 +1,8 @@
+{
+  "name": "r20261130-superfunded-quarantine",
+  "base_deploy": "6b0d3e0164d1415d5ded717c",
+  "tsv_sha256": "2635aa8edcaa2fbcb9960750fa71221c99e412f07a19ea6ad102ce559f97f0f1",
+  "tsv_files": 219,
+  "preview_mode": "slim-changed-files-plus-prod-assets",
+  "note": "Full-site copy omitted because GitHub Pages artifact already exceeds 1GB."
+}

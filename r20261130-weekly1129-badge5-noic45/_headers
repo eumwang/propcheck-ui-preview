@@ -1,0 +1,14 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/perf-data/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/hero-a-*.webp
+  Cache-Control: public, max-age=3600
+
+/giveaway/*
+  X-Robots-Tag: noindex
