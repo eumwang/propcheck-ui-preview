@@ -25,10 +25,10 @@
   },
   "derivation": {
     "tag_cutoff": "tag-badges-v194.json review_source.scoped_company_end_exclusive_utc (max)",
-    "review_cutoff": "weekC end 2026-11-29 21:05 JST = 2026-11-29T12:05:00Z (weekC_scores_v4.json / reviewed window)",
-    "report_period": "normal-report-ratios snapshot start 2024-09-23 / end 2026-11-29 (exclusive 21:05 JST)",
-    "score_as_of": "overall-reference as_of 2026-11-29",
-    "overall_reference_as_of_in_file": "2026-11-29",
+    "review_cutoff": "weekF end 2026-12-20 16:00 JST (weekly_20261220 / reviewed window)",
+    "report_period": "normal-report-ratios snapshot start 2024-09-23 / end 2026-12-20 (exclusive 16:00 JST)",
+    "score_as_of": "overall-reference as_of 2026-12-20",
+    "overall_reference_as_of_in_file": "2026-12-20",
     "foundation_basis_date": "overall-reference-v194.json foundation_model_trial_date",
     "plans_checked": "ja-v204/plan-options-v168.json checked_on (min/max)"
   }
